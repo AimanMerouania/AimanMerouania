@@ -38,4 +38,4 @@ Pilotage d'un drone sous Unreal Engine 5, en C++. Exercice technique pour une ca
 
 ## Et l'IA ?
 
-J'utilise des assistants IA, surtout Claude Code, pour coder, tester et relire. Les commits faits avec Claude le mentionnent.
+J'utilise des assistants IA, surtout Claude Code, pour coder, tester et relire.
