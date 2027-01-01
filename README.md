@@ -7,6 +7,10 @@ Développeur full stack **Java / Spring Boot** et **React / TypeScript**. Ingén
 
 ## Projets
 
+### [FinRkhiss](https://github.com/AimanMerouania/finrkhiss-demo)
+Comparateur de prix autour de soi, avec la date de chaque prix. Projet personnel.
+Java 25, Spring Boot 4, PostgreSQL et PostGIS, React 19, TypeScript, Docker.
+
 ### [Cost-optimizer](https://github.com/AimanMerouania/Cost-optimizer)
 Suivi des coûts et de la rentabilité d'une exploitation agricole. C'est mon projet de fin d'études.
 Java 17, Spring Boot 3, React 19, TypeScript, PostgreSQL, Docker.
@@ -21,6 +25,9 @@ Suivi d'entraînement sportif, réalisé en binôme. Flutter, Dart, BLoC.
 
 ### [DroneExplorer](https://github.com/AimanMerouania/DroneExplorer)
 Pilotage d'un drone sous Unreal Engine 5, en C++. Exercice technique pour une candidature.
+
+### [Mes candidatures](https://github.com/AimanMerouania/candidatures-angular)
+Petite application de suivi de candidatures. Angular 21, signaux, formulaire réactif, tests.
 
 ## Expérience
 
